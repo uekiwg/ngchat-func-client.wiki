@@ -9,7 +9,7 @@
 3. config_firebase.json へAPIキー、認証メールアドレス(Firebaseアカウント)、FunctionsのURLを設定する。  
 
 4. 依存ライブラリのインストール  
-  `pip install requests`
+  `pip install requests`  
   `pip install pyrebase`  
   ※UnicodeDecodeError: 'cp932' codec can't decode byte 0x93 in position 502: illegal multibyte sequence
     エラーが発生する場合、インストールモジュールをダウンロードして、setup.pyを修正 
